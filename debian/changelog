@@ -1,3 +1,9 @@
+kernelshark (2.3.1-2deepin1) unstable; urgency=medium
+
+  * Bump version to 2.3.1-2deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:34:30 +0800
+
 kernelshark (2.3.1-2) unstable; urgency=medium
 
   * Add upstream patch to fix FTBFS with gcc-14. (Closes: #1075112)
